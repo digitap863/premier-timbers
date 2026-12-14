@@ -30,9 +30,10 @@ const MapSection = () => {
 
     return (
         <div ref={containerRef} className="w-full h-[40vh] md:h-[60vh]">
-            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3928.383016399324!2d76.329281!3d10.067669!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b080e9ca95b6df3%3A0x8d6039d580ba14b8!2sPremier%20Timber%20Industries!5e0!3m2!1sen!2sin!4v1794553159681!5m2!1sen!2sin" className="h-full w-full" style={{ border: 0 }} loading="lazy" ></iframe>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3929.4143034420495!2d76.28925319999999!3d9.9825944!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b080d48c5bdd4d1%3A0x8264662d9b478719!2sPremier%20Timbers!5e0!3m2!1sen!2sin!4v1797249262021!5m2!1sen!2sin" className="h-full w-full" style={{ border: 0 }} loading="lazy" ></iframe>
         </div>
     );
 }
 
 export default MapSection;
+

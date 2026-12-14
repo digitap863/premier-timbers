@@ -91,8 +91,8 @@ export default function ContactForm() {
                         Send Messages
                     </h2>
                     <p data-contact-form-head className="mx-auto mt-4 font-heading max-w-[610px] text-base leading-[23px] text-white max-md:mt-3 max-md:text-sm max-md:leading-6">
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit
-                        tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
+                        Have a question about timber species, custom sizing, or bulk orders?
+                        Send us a message and our team will get back to you promptly.
                     </p>
                 </div>
 

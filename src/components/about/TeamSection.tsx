@@ -9,26 +9,27 @@ const team = [
         name: "Indah Ningsih",
         role: "Founder & CEO",
         image: "/about/team1.jpg",
+        bio: "Guiding Premier Timbers with a focus on sustainable sourcing, craftsmanship, and lasting client relationships.",
     },
     {
         name: "Frank Ansems",
         role: "Timber Management",
         image: "/about/team1.jpg",
+        bio: "Overseeing timber grading, kiln seasoning, and inventory quality across our local and imported wood stocks.",
     },
     {
         name: "Lawrence Petrie",
         role: "Operations Manager",
         image: "/about/team1.jpg",
+        bio: "Coordinating sawmill production, wood treatment, and timely delivery for residential and commercial orders.",
     },
     {
         name: "Ruth Aquilani",
         role: "Our Team",
         image: "/about/team1.jpg",
+        bio: "Supporting customer enquiries, bespoke joinery coordination, and smooth day-to-day branch operations.",
     },
 ];
-
-const bio =
-    "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.";
 
 export default function TeamSection() {
     const sectionRef = useRef<HTMLElement>(null);
@@ -126,7 +127,7 @@ export default function TeamSection() {
                                     {member.role}
                                 </p>
                                 <p className="mt-4 max-w-[260px] text-base font-sans leading-[21px] text-neutral-500 sm:max-w-none max-md:mt-3 max-md:max-w-none max-md:text-[15px] max-md:leading-6">
-                                    {bio}
+                                    {member.bio}
                                 </p>
                             </div>
                         </article>

@@ -59,9 +59,9 @@ const Services = () => {
                     Responsible forestry &amp; quality timber
                 </h2>
                 <p data-services-head className="mt-3 max-w-[690px] text-base leading-[22px] text-[#7a7a7a] font-sans">
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                    Pellentesque euismod scelerisque facilisis. Nullam et porttitor
-                    urna. Quisque placerat nulla vitae orci vehicula laoreet.
+                    From precision sawmilling and kiln seasoning to wood treatment and
+                    bespoke joinery, we deliver reliable, sustainably sourced timber
+                    solutions for homes and businesses.
                 </p>
 
                 {/* Cards */}
